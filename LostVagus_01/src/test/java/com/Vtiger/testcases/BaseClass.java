@@ -28,7 +28,7 @@ public class BaseClass {
 		
 		switch (browser .toLowerCase()) {
 		case  "chrome":
-		driver =new ChromeDriver();
+		driver = new ChromeDriver();
 		break;
 		
 		case  "msedge":
